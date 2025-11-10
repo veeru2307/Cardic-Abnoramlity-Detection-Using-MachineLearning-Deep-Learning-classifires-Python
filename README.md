@@ -103,8 +103,8 @@ python all_models_tester.py
 ## 🤝 Connect With Me
 👤 **Veeresh Chippalakatti**  
 🔗 GitHub: https://github.com/veeru2307  
-📧 Email: *(Add your email here)*  
-💼 LinkedIn: *(Add your LinkedIn URL here)*  
+📧 Email:\ veereshc2307@gmail.com 
+💼 LinkedIn: https://www.linkedin.com/in/veeresh-chippalakatti/
 
 ---
 
